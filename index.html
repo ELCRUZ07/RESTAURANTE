@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante - Nuestra Carta</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>Hamburguesas Pa' Sumercé</h1>
+            <p class="subtitle">Las mejores burgers de la región</p>
+        </header>
+
+        <div class="toolbar">
+            <div class="search-box">
+                <input id="searchInput" type="search" placeholder="Buscar plato o ingrediente..." autocomplete="off">
+            </div>
+            <div class="actions">
+                <input id="priceFilter" type="number" min="0" placeholder="Precio máximo">
+                <button id="applyFilter">Filtrar</button>
+                <button id="showAll" class="secondary">Mostrar todo</button>
+            </div>
+        </div>
+
+        <!-- Menu Principal -->
+        <main class="menu">
+            <!-- Sección de Hamburguesas -->
+            <section class="menu-section">
+                <h2>Hamburguesas</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <h3>Pa' Sumercé</h3>
+                        <p class="description">Pan sellado en mantequilla, doble carne (artesanal y de la casa), queso, jamón, huevo, vegetales, papa fósforo, chicharrón y mazorca.</p>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Fuego</h3>
+                        <p class="description">Pan sellado en mantequilla, carne artesanal, queso, jamón, huevo, vegetales, papa fósforo, pimentón, jalapeños, chorizo y maicitos picantes.</p>
+                    </div>
+                    <div class="menu-item">
+                        <h3>La Berrionda</h3>
+                        <p class="description">Pan sellado en mantequilla, carne artesanal, pollo desmechado, queso, jamón, vegetales, papa fósforo, maíz tierno y tocineta.</p>
+                    </div>
+                    <div class="menu-item">
+                        <h3>La Carranguera</h3>
+                        <p class="description">Pan sellado en mantequilla, carne de la casa, queso, jamón, huevo, vegetales, papa fósforo, Doritos y guacamole.</p>
+                    </div>
+                    <div class="menu-item">
+                        <h3>La Berraca</h3>
+                        <p class="description">Pan sellado en mantequilla, pollo apanado, queso, jamón, huevo, vegetales, papa fósforo, maduritos en salsa y tocineta.</p>
+                    </div>
+                    <div class="menu-item">
+                        <h3>La Boyacá</h3>
+                        <p class="description">Pan sellado en mantequilla, carne artesanal, queso, jamón, huevo, vegetales, papa fósforo, costillitas y tocineta.</p>
+                    </div>
+                    <div class="menu-item">
+                        <h3>La Pastusa</h3>
+                        <p class="description">Pan sellado en mantequilla, carne artesanal, queso, jamón, vegetales, papa fósforo, piña asada y tocineta.</p>
+                    </div>
+                    <div class="menu-item">
+                        <h3>La Jedionda</h3>
+                        <p class="description">Pan sellado en mantequilla, carne artesanal, queso apanado, jamón, huevo, vegetales, papa fósforo, tocineta y champiñón.</p>
+                    </div>
+                    <div class="menu-item">
+                        <h3>La Jachosa</h3>
+                        <p class="description">Pan sellado en mantequilla, carne artesanal, queso, jamón, vegetales, papa fósforo.</p>
+                    </div>
+                    <div class="menu-item">
+                        <h3>La Embejucada</h3>
+                        <p class="description">Pan sellado en mantequilla, carne vegetariana, queso, salchicha vegetariana, champiñón, aguacate, papa fósforo.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Mini Hamburguesas -->
+            <section class="menu-section">
+                <h2>Mini Hamburguesas (x10 Unidades)</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <h3>Las Jachositas</h3>
+                        <p class="description">Pan sellado en mantequilla, carne artesanal, queso cheddar, jamón, vegetales y salsas de la casa.</p>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Las Boyacenses</h3>
+                        <p class="description">Pan sellado en mantequilla, carne artesanal, queso, jamón, vegetales, costillitas y salsas de la casa.</p>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Las Berraquitas</h3>
+                        <p class="description">Pan sellado en mantequilla, carne artesanal, queso, jamón, vegetales, chicharrón y salsas de la casa.</p>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Las Berrionditas</h3>
+                        <p class="description">Pan sellado en mantequilla, carne artesanal, queso, jamón, vegetales, guacamole, chorizo y salsas de la casa.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Salchipapas -->
+            <section class="menu-section">
+                <h2>Salchipapas</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <h3>La Malcriada</h3>
+                        <p class="description">Papa artesanal, salchicha ranchera, costillitas ahumadas, carne de la casa, pico de gallo, huevo de codorniz, lechuga, papa fósforo, maíz tierno y salsas.</p>
+                    </div>
+                    <div class="menu-item">
+                        <h3>La Chusca</h3>
+                        <p class="description">Papa artesanal, pollo, carne de la casa, salchicha ranchera, chorizo, tocineta crispy, chicharrón, queso fundido, papa fósforito, huevo de codorniz y salsas.</p>
+                    </div>
+                    <div class="menu-item">
+                        <h3>La Chambona</h3>
+                        <p class="description">Papa artesanal y papa criolla, maduritos, salchicha, queso fundido, habas crocantes, pollo apanado, papa fósforo, tocineta, huevo de codorniz y salsas.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Patacón -->
+            <section class="menu-section">
+                <h2>Pataconazo</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <h3>Patacón Premium</h3>
+                        <p class="description">Patacón premium, carne desmechada, pollo desmechado, lechuga, maíz, huevo de codorniz, guacamole, pico de gallo, queso fundido y salsas.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Perros Calientes -->
+            <section class="menu-section">
+                <h2>Perros Calientes</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <h3>El Boyaco</h3>
+                        <p class="description">Pan al vapor, salchicha americana en salsa de queso, guacamole, pico de gallo, queso, papa fósforito, huevo de codorniz y salsas.</p>
+                    </div>
+                    <div class="menu-item">
+                        <h3>El Guache</h3>
+                        <p class="description">Pan al vapor, salchicha americana, tocineta, maíz en salsa, queso, papa fósforo, cebolla picada, tocineta crispy, perejil y salsas.</p>
+                    </div>
+                    <div class="menu-item">
+                        <h3>El Jijuemadre</h3>
+                        <p class="description">Pan al vapor, chorizo ranchero, carne de la casa, pollo desmechado, queso, papa fósforito y salsas.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Bebidas -->
+            <section class="menu-section">
+                <h2>Bebidas</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <h3>Limonada Natural</h3>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Coca-Cola PET 1.5 L</h3>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Coca-Cola 350 ml</h3>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Coca-Cola 237 ml</h3>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Coca-Cola PET 400 ml</h3>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Cuatro PET 400 ml</h3>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Kola Román PET 400 ml</h3>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Agua Pura 600 ml</h3>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Agua Saborizada 280 ml</h3>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Coronita</h3>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Club Colombia</h3>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 Hamburguesas Pa' Sumercé. Todos los derechos reservados.</p>
+            <p>📱 WhatsApp: <strong>320 353 2507</strong></p>
+        </footer>
+    </div>
+
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <aside class="cart-drawer" aria-hidden="true">
+        <div class="drawer-header">
+            <div>
+                <p class="drawer-label">Tu carrito</p>
+                <h2>Pedido actual</h2>
+            </div>
+            <button class="drawer-close" aria-label="Cerrar carrito">&times;</button>
+        </div>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-summary">
+            <div class="summary-row">
+                <span>Productos</span>
+                <strong id="cartCount">0</strong>
+            </div>
+            <div class="summary-row">
+                <span>Total</span>
+                <strong id="cartTotal">$0</strong>
+            </div>
+        </div>
+        <button id="whatsappButton" class="whatsapp-button">Enviar pedido por WhatsApp</button>
+    </aside>
+
+    <button class="cart-button" aria-label="Abrir carrito">
+        <span class="cart-count">0</span>
+        Carrito
+    </button>
+
+    <div id="toast" class="toast" aria-live="polite"></div>
+
+    <script src="app_page.js"></script>
+</body>
+</html>
